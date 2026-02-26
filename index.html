@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台灣10大必拜廟宇開運地圖</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f0ede5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        /* 滿版 Banner 設定 */
+        .full-banner {
+            width: 100%;
+            background-color: #fff;
+            border-bottom: 4px solid #d2b48c;
+            line-height: 0;
+        }
+        .full-banner img {
+            width: 100%;
+            height: auto;
+            max-height: 80vh; /* 避免在超大螢幕下過高 */
+            object-fit: contain;
+            display: block;
+        }
+        .card-container {
+            max-width: 600px;
+            width: 92%;
+            background-color: #fbf7f0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin: -40px 0 40px 0; /* 讓內容稍微往上提，產生疊層感 */
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            position: relative;
+            z-index: 10;
+        }
+        .content-section {
+            padding: 40px 24px;
+            color: #4a3728;
+        }
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #8b4513;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .temple-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .temple-card {
+            background-color: white;
+            padding: 18px;
+            border-radius: 12px;
+            border-left: 6px solid #b45309;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+        }
+        .temple-name {
+            font-weight: 700;
+            color: #b45309;
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+            display: block;
+        }
+        .temple-detail {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.6;
+        }
+        .tips-container {
+            margin-top: 35px;
+            background-color: #fff9e6;
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px dashed #d2b48c;
+        }
+        .tips-title {
+            font-weight: bold;
+            color: #856404;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .line-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #06C755;
+            color: white;
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 35px 0 15px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(6, 199, 85, 0.4);
+        }
+        .line-btn:hover {
+            background-color: #05b34c;
+            transform: translateY(-2px);
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 1rem;
+            color: #9ca3af;
+            padding-bottom: 30px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 滿版上方 Banner -->
+<div class="full-banner">
+    <img src="https://api.deepai.org/job-view-file/4a8e6abd-5b34-4ea7-92ad-257f0113715f/outputs/output.jpg" alt="台灣靈驗廟宇巡禮開運地圖" onerror="this.src='https://images.unsplash.com/photo-1590424600023-e59392036798?auto=format&fit=crop&q=80&w=1000'">
+</div>
+
+<div class="card-container">
+    <div class="content-section">
+        <h2 class="section-title">🏮 台灣必拜名廟精選 🏮</h2>
+        
+        <div class="temple-list">
+            <div class="temple-card">
+                <span class="temple-name">1. 台北行天宮 (關聖帝君)</span>
+                <span class="temple-detail">專長：事業發展、為人忠義、斬小人化解是非。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">2. 中和烘爐地 (土地公)</span>
+                <span class="temple-detail">專長：財運亨通、祈求正財、保佑地方平安。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">3. 新竹城隍廟 (都城隍爺)</span>
+                <span class="temple-detail">專長：主持公道、庇佑事業、家庭平安順遂。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">4. 大甲鎮瀾宮 (媽祖)</span>
+                <span class="temple-detail">專長：聞名全台的媽祖信仰，祈求萬事平安、消災解厄。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">5. 南投紫南宮 (土地公)</span>
+                <span class="temple-detail">專長：全台最靈驗發財金、求財、保佑財路大開。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">6. 鹿港天后宮 (媽祖)</span>
+                <span class="temple-detail">專長：古蹟名廟，保佑出入平安、心想事成。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">7. 北港武德宮 (財神總廟)</span>
+                <span class="temple-detail">專長：五路財神之首，祈求財源廣進、補財庫首選。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">8. 台南大天后宮 (媽祖)</span>
+                <span class="temple-detail">專長：保佑闔家平安、姻緣順遂、趨吉避凶。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">9. 高雄關帝廟 (關聖帝君)</span>
+                <span class="temple-detail">專長：祈求事業飛黃騰達、忠義精神保佑職場順利。</span>
+            </div>
+            
+            <div class="temple-card">
+                <span class="temple-name">10. 屏東慈鳳宮 (媽祖)</span>
+                <span class="temple-detail">專長：屏東信仰中心，祈求平安、事事圓滿。</span>
+            </div>
+        </div>
+
+        <div class="tips-container">
+            <div class="tips-title">💡 參拜小秘訣</div>
+            <p>- 祭拜順序：留意廟宇規定的進門順序（通常為龍門進、虎門出）。</p>
+            <p>- 供品準備：祭拜土地公時，建議準備其最喜愛的「軟 Q 麻糬」。</p>
+            <p>- 2026 馬年提醒：視生肖需求規劃點亮光明燈或安太歲，祈求整年順遂。</p>
+        </div>
+
+        <a href="https://lin.ee/ycwpKWw" target="_blank" class="line-btn">
+            <svg style="width:28px;height:28px;margin-right:12px" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M24 10.304c0-5.231-5.384-9.488-12-9.488s-12 4.257-12 9.488c0 4.69 4.276 8.611 10.057 9.355.391.084.923.258 1.057.592.121.303.079.777.039 1.082l-.171 1.025c-.052.311-.252 1.218 1.087.665 1.339-.553 7.218-4.251 9.851-7.276 2.083-2.317 2.08-4.144 2.08-5.442z"/>
+            </svg>
+            加素美姐 LINE 好友
+        </a>
+
+        <div class="footer-brand">
+            — 素美姐的殯葬大小事 —
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
